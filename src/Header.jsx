@@ -196,6 +196,7 @@ export function Footer({ home: e = '' }) {
           {'© '}
           {new Date().getFullYear()} {i.name}. جميع الحقوق محفوظة.
         </p>
+        <a href="https://barmajha.com" target="_blank" rel="noopener" dir="ltr">Powered by Barmajha</a>
         <a href={e || '#top'}>العودة إلى الأعلى ↑</a>
       </div>
     </footer>
